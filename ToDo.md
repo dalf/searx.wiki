@@ -1,4 +1,4 @@
-* [improve mediawiki engine](https://fr.wikipedia.org/w/api.php?action=query&list=search&srsearch=houe&srprop=snippet&srlimit=10)
+* [improve mediawiki engine](https://fr.wikipedia.org/w/api.php?action=query&list=search&srsearch=houe&srprop=snippet&srlimit=10) and [mediwiki parser](http://bazaar.launchpad.net/~benji2/wikipediadumpreader/trunk/view/head:/dumpReader.py)
 * dailymotion engine : raw HTML tags in search results
 * css : when screen with < 600px then set #search_wrapper to 90% (smartphone)
 * focus on #q only if empty (the keyboard is shown on smartphone)
