@@ -1,0 +1,5 @@
+* [improve mediawiki engine](https://fr.wikipedia.org/w/api.php?action=query&list=search&srsearch=houe&srprop=snippet&srlimit=10)
+* dailymotion engine : raw HTML tags in search results
+* css : when screen with < 600px then set #search_wrapper to 90% (smartphone)
+* focus on #q only if empty (the keyboard is shown on smartphone)
+* opensearch with mobile version of FF : doesn't work when a selection.
