@@ -4,3 +4,4 @@
 * focus on #q only if empty (the keyboard is shown on smartphone)
 * opensearch with mobile version of FF : doesn't work when a selection.
 * Note : / and /index.php are considered as two different pages.
+* search for : nl.bitwalker.useragentutils.UserAgent , the link to http://code.google.com/p/user-agent-utils/source/browse/trunk/... gives a 404 error.
