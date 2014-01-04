@@ -2,4 +2,6 @@
 * dailymotion engine : raw HTML tags in search results
 * opensearch with mobile version of FF : doesn't work when a selection.
 * Note : / and /index.php are considered as two different pages.
-* search for : nl.bitwalker.useragentutils.UserAgent , the link to http://code.google.com/p/user-agent-utils/source/browse/trunk/... gives a 404 error.
+* yahoo engine : -yahoo nl.bitwalker.useragentutils.UserAgent , the link to http://code.google.com/p/user-agent-utils/source/browse/trunk/... gives a 404 error. The xpath should be used : .//h3/a/@href 
+** Problem : There is a yahoo redirection
+** Second problem : there is no result when used from a mobile phone (the html result is different for a mobile phone) 
