@@ -2,4 +2,4 @@
 * display more from duckduckgo api : related topic, instant answer ... 
 * opensearch with mobile version of FF : doesn't work when a selection.
 * Note : / and /index.php are considered as two different pages.
-* Second problem : there is no result when used from a mobile phone (the html result is different for a mobile phone) 
+* Yahoo engine : there is no result when used from a mobile phone (the html result is different for a mobile phone) 
