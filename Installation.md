@@ -31,7 +31,7 @@ cp engines.cfg_sample engines.cfg
 sed -i -e "s/ultrasecretkey/`openssl rand -hex 16`/g" searx/settings.py
 ```
 
-edit searx/settings.py and / or engines.cfg if necessary.
+edit searx/settings.py or engines.cfg if necessary.
 
 ## check
 start searx :
@@ -121,13 +121,14 @@ sudo /etc/init.d/nginx restart
 ## with apache 
 **FIXME : not tested**
 
+Add wsgi mod :
 ```sh
 sudo apt-get install libapache2-mod-wsgi
 sudo a2enmod mod-wsgi
 ```
 
 Add this configuration :
-```
+```apache
 <Location />
     Options FollowSymLinks Indexes
     SetHandler uwsgi-handler
