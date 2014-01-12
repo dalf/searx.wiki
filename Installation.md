@@ -25,7 +25,7 @@ virtualenv searx-ve
 pip install -r requirements.txt
 ```
 
-# configuration
+## configuration
 ```
 cp engines.cfg_sample engines.cfg
 sed -i -e "s/ultrasecretkey/`openssl rand -hex 16`/g" searx/settings.py
@@ -33,7 +33,7 @@ sed -i -e "s/ultrasecretkey/`openssl rand -hex 16`/g" searx/settings.py
 
 edit searx/settings.py and / or engines.cfg if necessary.
 
-# check
+## check
 start searx :
 ```
 python searx/webapp.py
