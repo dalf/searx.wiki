@@ -1,12 +1,23 @@
+step by step installation for Debian / Ubuntu with virtualenv.
+
 source : https://about.okhin.fr/posts/Searx/ with some additions
 
-# installation
+# basic installation
+
+Install packages :
 ```sh
-sudo apt-get install build-essential gcc libxslt-dev python2.7-dev
+sudo apt-get install git build-essential gcc libxslt-dev python-dev
+```
+Install searx :
+```sh
 sudo useradd searx
 cd /usr/local
 sudo git clone https://github.com/asciimoo/searx.git
 sudo chown searx:searx -R /usr/local/searx
+```
+
+Instance dependencies with a virtualenv :
+```sh
 sudo searx
 cd /usr/local/searx
 virtualenv searx-ve
@@ -17,28 +28,23 @@ pip install -r requirements.txt
 # configuration
 ```
 cp engines.cfg_sample engines.cfg
+sed -i -e "s/ultrasecretkey/`openssl rand -hex 16`/g" searx/settings.py
 ```
 
-edit searx/settings.py :
-
-```python
-port = 8888
-secret_key = "ultrasecretkey" # change this!
-debug = True
-request_timeout = 5.0 # seconds
-weights = {} # 'search_engine_name': float(weight) | default is 1.0
-blacklist = [] # search engine blacklist
-categories = {} # custom search engine categories
-base_url = None # "https://your.domain.tld/" or None (to use request parameters)
-```
+edit searx/settings.py and / or engines.cfg if necessary.
 
 # check
-check everything is fine :
+start searx :
 ```
 python searx/webapp.py
 ```
 
 go to [http://localhost:8888](http://localhost:8888)
+
+if everything works fine, disable debug option in searx/settings.py :
+```
+sed -i -e "s/debug = True/debug = False/g" settings.py
+```
 
 # uwsgi
 
@@ -79,15 +85,21 @@ chdir = /usr/local/searx/searx/
 callable = app
 ```
 
-More sh scripts :
+Restart uwsgi :
 ```sh
 cd /etc/uwsgi/apps-enabled
 ln -s ../apps-available/searx.ini
-/etc/init.d/uwsgi start
+/etc/init.d/uwsgi restart
 ```
 
 # web server
 ## with nginx
+If nginx is not installed (uwsgi will not work with nginx-light) :
+```sh
+sudo apt-get install nginx
+```
+
+create /etc/nginx/sites-available/searx with :
 ```Nginx
 server {
     listen 80;
@@ -101,5 +113,29 @@ server {
 }
 ```
 
+Restart nginx :
+```sh
+sudo /etc/init.d/nginx restart
+```
+
 ## with apache 
-TODO
+**FIXME : not tested**
+
+```sh
+sudo apt-get install libapache2-mod-wsgi
+sudo a2enmod mod-wsgi
+```
+
+Add this configuration :
+```
+<Location />
+    Options FollowSymLinks Indexes
+    SetHandler uwsgi-handler
+    uWSGISocket /run/uwsgi/app/searx/socket
+</Location>
+```
+
+Restart Apache :
+```sh
+sudo /etc/init.d/apache2 restart
+```
