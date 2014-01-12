@@ -38,7 +38,7 @@ check everything is fine :
 python searx/webapp.py
 ```
 
-go to http://localhost:8888
+go to [http://localhost:8888](http://localhost:8888)
 
 # uwsgi
 
@@ -78,3 +78,28 @@ chdir = /usr/local/searx/searx/
 # The variable holding flask application
 callable = app
 ```
+
+More sh scripts :
+```sh
+cd /etc/uwsgi/apps-enabled
+ln -s ../apps-available/searx.ini
+/etc/init.d/uwsgi start
+```
+
+# web server
+## with nginx
+```Nginx
+server {
+    listen 80;
+    server_name searx.example.com;
+    root /usr/local/searx
+
+    location / {
+            include uwsgi_params;
+            uwsgi_pass unix:/run/uwsgi/app/searx/socket;
+    }
+}
+```
+
+## with apache 
+TODO
