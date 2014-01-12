@@ -55,7 +55,7 @@ Install packages :
 sudo apt-get install uwsgi uwsgi-plugin-python
 ```
 
-Create configuration file /etc/uwsgi/apps-available/searx.ini with this content :
+Create the configuration file /etc/uwsgi/apps-available/searx.ini with this content :
 ```
 [uwsgi]
 # Who will run the code
