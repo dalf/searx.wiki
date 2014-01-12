@@ -46,13 +46,16 @@ if everything works fine, disable debug option in searx/settings.py :
 sed -i -e "s/debug = True/debug = False/g" settings.py
 ```
 
+At this point searx is not demonized, uwsgi allows this.
+
 # uwsgi
 
+Install packages :
 ```
 sudo apt-get install uwsgi uwsgi-plugin-python
 ```
 
-Create /etc/uwsgi/apps-available/searx.ini with :
+Create configuration file /etc/uwsgi/apps-available/searx.ini with this content :
 ```
 [uwsgi]
 # Who will run the code
@@ -93,13 +96,14 @@ ln -s ../apps-available/searx.ini
 ```
 
 # web server
+
 ## with nginx
-If nginx is not installed (uwsgi will not work with nginx-light) :
+If nginx is not installed (uwsgi will not work with the package nginx-light) :
 ```sh
 sudo apt-get install nginx
 ```
 
-create /etc/nginx/sites-available/searx with :
+Create the configuration file /etc/nginx/sites-available/searx with this content :
 ```Nginx
 server {
     listen 80;
