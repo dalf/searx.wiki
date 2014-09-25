@@ -1,3 +1,3 @@
-Available public [searx instances](https://github.com/asciimoo/searx/wiki/Searx-instances)
-
-[ToDo]
+http://openweathermap.org/current
+http://www.freebase.com/
+https://developers.google.com/freebase/
