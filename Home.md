@@ -13,3 +13,6 @@ Music :
 Wikipedia :
 * http://fr.wikipedia.org/wiki/Sp%C3%A9cial:ApiSandbox#action=query&prop=extracts&format=json&exchars=2000&exlimit=1&exintro=&explaintext=&titles=lazuli
 * http://wdq.wmflabs.org/
+
+Image en base64 : 
+* http://stackoverflow.com/questions/3715493/encoding-an-image-file-with-base64
