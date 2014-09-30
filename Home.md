@@ -9,6 +9,7 @@ GeoSearch
 Music : 
 * https://musicbrainz.org/doc/MusicBrainz_Picard/Plugins/API
 * https://musicbrainz.org/ws/2/url?resource=http://en.wikipedia.org/wiki/The_Flower_Kings
+* https://www.bandsintown.com/api/overview
 
 Wikipedia :
 * http://fr.wikipedia.org/wiki/Sp%C3%A9cial:ApiSandbox#action=query&prop=extracts&format=json&exchars=2000&exlimit=1&exintro=&explaintext=&titles=lazuli
