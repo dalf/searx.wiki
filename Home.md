@@ -25,3 +25,7 @@ Image en base64 :
 Github: 
 * https://searchcode.com/
 * http://grepcode.com/
+
+Wikidata :
+* https://www.wikidata.org/wiki/Wikidata:WikiProject_Infoboxes 
+* https://www.wikidata.org/wiki/Special:ListDatatypes
