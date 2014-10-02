@@ -19,3 +19,7 @@ Wikipedia :
 
 Image en base64 : 
 * http://stackoverflow.com/questions/3715493/encoding-an-image-file-with-base64
+
+Github: 
+* https://searchcode.com/
+* http://grepcode.com/
