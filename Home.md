@@ -5,6 +5,7 @@
 
 GeoSearch
 * https://en.wikipedia.org/w/api.php?action=query&list=geosearch&gsradius=10000&gscoord=45.68845|5.915279&gsprop=type
+* https://fr.wikipedia.org/w/api.php?action=query&format=jsonfm&colimit=max&prop=pageimages|coordinates&pithumbsize=180&pilimit=50&generator=geosearch&ggscoord=45.649392|5.859076&ggsradius=10000&ggsnamespace=0&ggslimit=50
 * https://www.mediawiki.org/wiki/Extension:GeoData#list.3Dgeosearch
 
 Music : 
