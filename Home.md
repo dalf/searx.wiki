@@ -11,10 +11,15 @@ GeoSearch
 Music : 
 * https://musicbrainz.org/doc/MusicBrainz_Picard/Plugins/API
 * https://musicbrainz.org/ws/2/url?resource=http://en.wikipedia.org/wiki/The_Flower_Kings
-* https://www.bandsintown.com/api/overview
-* http://api.wikia.com/wiki/LyricWiki_API
-* https://github.com/ronie/script.cu.lrclyrics/tree/master/resources/lib/culrcscrapers
 * http://musicbrainz.org/ws/2/release?artist=65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab
+* https://github.com/ronie/script.cu.lrclyrics/tree/master/resources/lib/culrcscrapers
+* bandsintown :
+* https://www.bandsintown.com/api/overview
+* http://api.bandsintown.com/artists/mbid_86d4e0af-e422-4f17-9f92-733fb0685585/events.xml
+
+Lyrics :
+* http://api.wikia.com/wiki/LyricWiki_API
+
 
 Wikipedia :
 * http://fr.wikipedia.org/wiki/Sp%C3%A9cial:ApiSandbox#action=query&prop=extracts&format=json&exchars=2000&exlimit=1&exintro=&explaintext=&titles=lazuli
