@@ -14,6 +14,7 @@ Music :
 * https://www.bandsintown.com/api/overview
 * http://api.wikia.com/wiki/LyricWiki_API
 * https://github.com/ronie/script.cu.lrclyrics/tree/master/resources/lib/culrcscrapers
+* http://musicbrainz.org/ws/2/release?artist=65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab
 
 Wikipedia :
 * http://fr.wikipedia.org/wiki/Sp%C3%A9cial:ApiSandbox#action=query&prop=extracts&format=json&exchars=2000&exlimit=1&exintro=&explaintext=&titles=lazuli
