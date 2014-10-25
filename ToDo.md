@@ -5,6 +5,7 @@
 - #search_submit : avoid text bellow
 - suggestion at the end ?
 - .checkbox_container : disable selection (avoid selection instead of clicking)
+- when the user clicks on #search_url  autoselect the url
 
 ## scroll by touch event
 - http://css-tricks.com/snippets/css/momentum-scrolling-on-ios-overflow-elements/
