@@ -7,6 +7,7 @@ URL in results
   * fr-fr.facebook.com/something --> www.facebook.com/something
   * tripadvisor.com/something --> tripadvisor.fr/something
 * https version
+* */ redirect to */index.php (or same content)  
 
 # Versions
 
