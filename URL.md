@@ -11,5 +11,7 @@ URL in results
 
 # Versions
 
-* Language version ( en.wikipedia.org / fr.wikipedia.org )
+* Language version 
+  * en.wikipedia.org / fr.wikipedia.org
+  * */ and */en and */fr
 * Mobile web site / Normal web site ( m.en.wikipedia.org )
