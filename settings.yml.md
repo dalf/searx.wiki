@@ -15,11 +15,11 @@ ui:
 outgoing:
 	useragent_suffix : "" # suffix of searx_useragent, could contain informations like an email address to the administrator
 	proxies:
-	       http : http://localhost:3128
-	       https: http://localhost:3128
+		http : http://localhost:3128
+		https: http://localhost:3128
 	dns:
-                - 8.8.8.8
-                - 8.8.4.4
+		- 8.8.8.8
+		- 8.8.4.4
 	source_ips:
 		- 1.1.1.1
 		- 1.1.1.2
