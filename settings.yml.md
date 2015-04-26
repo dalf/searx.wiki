@@ -7,6 +7,7 @@ server:
 	base_url: False # Set custom base_url. Possible values: False or "https://your.custom.host/location/"
 	secret_key: "ultrasecret"  # change this!
 	image_proxy : False # Proxying image results through searx
+	default_method : "GET" # GET or POST
 ui:
 	themes_path : "" # Custom ui themes path - leave it blank if you didn't change
 	default_theme : oscar # ui theme
