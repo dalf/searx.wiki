@@ -17,7 +17,7 @@ outgoing:
 	proxies:
 	       http : http://localhost:3128
 	       https: http://localhost:3128
-        dns:
+	dns:
                 - 8.8.8.8
                 - 8.8.4.4
 	source_ips:
