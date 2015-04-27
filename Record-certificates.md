@@ -8,15 +8,13 @@ certificates = {}
 
 orig_connection_ssl_wrap_socket = connection.ssl_wrap_socket
 
-def ssl_wrap_socket(sock, keyfile=None, certfile=None, cert_reqs=None,
-                    ca_certs=None, server_hostname=None,
-                    ssl_version=None):
-     s = orig_connection_ssl_wrap_socket(sock, ...)
-     if s instanceof urllib3.contrib.pyopenssl.WrappedSocket:
-          certificates[server_hostname] = s.getpeercert()
+def ssl_wrap_socket(*args, **kwargs):
+     s = orig_connection_ssl_wrap_socket(*args, **kwargs)
+     if type(s) is urllib3.contrib.pyopenssl.WrappedSocket:
+          certificates[kwargs[server_hostname )] = s.getpeercert()
      return s
 
-# Monkey-patch urllib3 with hook to records certificates
+# Monkey-patch of the monkey-patch : hook to records certificates
 connection.ssl_wrap_socket = ssl_wrap_socket
 ```
 
