@@ -1,0 +1,1 @@
+https://stenevang.wordpress.com/2013/02/22/google-advanced-power-search-url-request-parameters/
