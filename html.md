@@ -29,3 +29,7 @@ consider to use two versions ?
 <!--<![endif]-->
 ```
 
+# leafletjs
+last version 0.7.7
+http://leafletjs.com/download.html
+https://github.com/Leaflet/Leaflet/blob/master/CHANGELOG.md
