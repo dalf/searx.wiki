@@ -1,6 +1,8 @@
 # header
 In the result pages for privacy :
 ```<meta name="robots" content="noindex,nofollow">```
+```meta http-equiv="googlebot" content="noarchive"```
+```meta name="robots" content="noarchive"```
 
 # bootstrap
 useless components : 
