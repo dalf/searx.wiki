@@ -36,3 +36,7 @@ Wikidata :
 * https://www.wikidata.org/wiki/Wikidata:WikiProject_Infoboxes 
 * https://www.wikidata.org/wiki/Special:ListDatatypes
 * https://www.wikidata.org/wiki/Q509075?uselang=fr --> P1482
+
+------
+Libs :
+https://pypi.python.org/pypi/ujson
