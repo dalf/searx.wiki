@@ -41,3 +41,4 @@ Wikidata :
 Libs :
 * https://pypi.python.org/pypi/ujson
 * https://github.com/commonsearch/urlparse4
+* https://github.com/google/re2
