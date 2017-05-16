@@ -35,3 +35,6 @@ consider to use two versions ?
 last version 0.7.7
 http://leafletjs.com/download.html
 https://github.com/Leaflet/Leaflet/blob/master/CHANGELOG.md
+
+# HTTP header
+* https://blog.appcanary.com/2017/http-security-headers.html
