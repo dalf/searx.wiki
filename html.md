@@ -4,6 +4,9 @@ In the result pages for privacy :
 ```meta http-equiv="googlebot" content="noarchive"```
 ```meta name="robots" content="noarchive"```
 
+# scrollbar
+https://css-tricks.com/almanac/properties/s/scrollbar/
+
 # bootstrap
 useless components : 
 - jumbotron
