@@ -14,8 +14,8 @@ Music :
 * http://musicbrainz.org/ws/2/release?artist=65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab
 * https://github.com/ronie/script.cu.lrclyrics/tree/master/resources/lib/culrcscrapers
 * bandsintown :
-* https://www.bandsintown.com/api/overview
-* http://api.bandsintown.com/artists/mbid_86d4e0af-e422-4f17-9f92-733fb0685585/events.xml
+* https://rest.bandsintown.com/artists/mbid_86d4e0af-e422-4f17-9f92-733fb0685585/events?app_id=searx
+* https://app.swaggerhub.com/search?type=API
 
 Lyrics :
 * http://api.wikia.com/wiki/LyricWiki_API
@@ -23,7 +23,7 @@ Lyrics :
 
 Wikipedia :
 * http://fr.wikipedia.org/wiki/Sp%C3%A9cial:ApiSandbox#action=query&prop=extracts&format=json&exchars=2000&exlimit=1&exintro=&explaintext=&titles=lazuli
-* http://wdq.wmflabs.org/
+* https://query.wikidata.org/
 
 Image en base64 : 
 * http://stackoverflow.com/questions/3715493/encoding-an-image-file-with-base64
