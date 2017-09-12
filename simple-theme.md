@@ -11,6 +11,7 @@ http://codepen.io/rachelandrew/pen/RKgevX
 * https://developers.google.com/web/updates/2017/09/nic61#share
 * https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-tap-highlight-color
 
+* https://pastebin.com/w9Sp7kup
 ```html
 <div style="
     padding-bottom: 5em;
