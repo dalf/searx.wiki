@@ -1,3 +1,5 @@
+https://evilmartians.com/chronicles/how-to-favicon-in-2021-six-files-that-fit-most-needs
+
 https://plainjs.com/javascript/events/live-binding-event-handlers-14/
 
 http://codepen.io/rachelandrew/pen/RKgevX
